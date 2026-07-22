@@ -1,0 +1,423 @@
+<!-- FreshBite - Food Ordering Template (No Database) -->
+<!-- Free Web Development Internship Online Task -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <h1 style="color: #FF6B35; font-size: 50px; background-color: antiquewhite; text-align: center;">Restaurant Listing</h1>
+
+</head>
+<body style="margin:0;font-family:Arial,Helvetica,sans-serif;background:#FFF8F0;">
+<!-- Navigation -->
+<div align="center" style="margin-top:-98px;">
+    <div id="topbar" style="display:flex;
+            align-items:center;
+            height:30px;
+            padding:20px;
+            top:0;">
+
+        <button onclick="toggleSidebar()"
+                style="
+                font-size:32px;
+                border:2px solid #2D1B12;
+                background:white;
+                cursor:pointer;
+                padding:5px 10px;
+                border-radius:8px;">
+            ☰
+        </button>
+
+    </div>
+    <div id="sidebar"
+         style="
+position:fixed;
+top:0;
+left:-320px;
+width:300px;
+height:100%;
+background:#FFF8F0;
+overflow-y:auto;
+transition:0.4s;
+box-shadow:4px 0 12px rgba(0,0,0,0.25);">
+
+
+        <button onclick="toggleSidebar()"
+                style="
+        font-size:32px;
+        border:2px solid #2D1B12;
+        background:white;
+        cursor:pointer;
+margin-top: 2px;">
+            X
+        </button>
+
+        <a href="index.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#173c90;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Home
+        </a>
+
+        <a href="restaurant.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#173c90;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Restaurant Listing
+        </a>
+
+        <a href="product.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#173c90;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Product Detail
+        </a>
+
+        <a href="shopping.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#173c90;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Shopping Cart
+        </a>
+
+        <a href="checkout.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#173c90;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Checkout
+        </a>
+
+        <a href="user.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#173c90;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            User Account
+        </a>
+
+        <a href="about.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#173c90;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            About Us
+        </a>
+
+        <a href="contact.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#173c90;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Contact Us
+        </a>
+
+    </div>
+
+    <div align="center" style="margin-top:40px;">
+    <label><b>Cuisine:</b></label>
+    <select id="cuisine" onchange="filterRestaurants()">
+        <option value="All">All</option>
+        <option value="Pizza">Pizza</option>
+        <option value="Fast Food">Fast Food</option>
+        <option value="Italian">Italian</option>
+        <option value="Bakery">Bakery</option>
+        <option value="Chinese">Chinese</option>
+        <option value="Healthy">Healthy</option>
+        <option value="beverage">Beverages</option>
+    </select>
+    <label><b>Rating:</b></label>
+    <select id="rating" onchange="filterRestaurants()">
+        <option value="0">All</option>
+        <option value="4.0">4★ & Above</option>
+        <option value="4.5">4.5★ & Above</option>
+    </select>
+    <label><b>Price:</b></label>
+    <select id="price" onchange="filterRestaurants()">
+        <option value="All">All</option>
+        <option value="₹">₹</option>
+        <option value="₹₹">₹₹</option>
+    </select>
+    </div>
+
+</div>
+<table id="dominos" align="center" cellpadding="20" cellspacing="20">
+
+    <tr>
+        <td align="center" style="border:1px solid #DDDDDD; border-radius:10px; background-color: white; width: 500px;">
+            <div style="padding:20px;">
+                <img src="domino.png" width="100%" height="170">
+                <h2>Domino's Pizza</h2>
+                <p>🍕 Pizza</p>
+                <p>⭐ 4.5</p>
+                <p>💰 ₹₹</p>
+                <p>🚚 30-35 mins</p>
+                <a href="Menu.html?restaurant=dominos">
+                    <button style="padding:12px 25px;background:#FF6B35;color:white;border:none;border-radius:8px;cursor:pointer;">
+                        View Menu
+                    </button>
+                </a>
+            </div>
+        </td>
+    </tr>
+
+</table>
+
+<table id="mcdonalds" align="center" cellpadding="20" cellspacing="20">
+    <tr>
+        <td align="center" style="border:1px solid #DDDDDD; border-radius:10px; background-color: white; width: 500px;">
+            <div style="padding:20px;">
+                <img src="mcdonald.png" width="220" height="170">
+                <h2>McDonald's</h2>
+                <p>🍔 Fast Food</p>
+                <p>⭐ 4.4</p>
+                <p>💰 ₹</p>
+                <p>🚚 20-25 mins</p>
+                <a href="Menu.html?restaurant=mcdonalds">
+                    <button style="padding:12px 25px;background:#FF6B35;color:white;border:none;border-radius:8px;">
+                        View Menu
+                    </button>
+                </a>
+            </div>
+        </td>
+    </tr>
+
+</table>
+
+<table id="pizzahut" align="center" cellpadding="20" cellspacing="20">
+    <tr>
+        <td align="center" width=650; style="border:1px solid #DDDDDD; border-radius:10px; background-color: white; width: 500px;">
+            <div style="padding:20px;">
+                <img src="pizza hut.png" width="220" height="170">
+                <h2>Pizza Hut</h2>
+                <p>🍝 Italian</p>
+                <p>⭐ 4.3</p>
+                <p>💰 ₹₹</p>
+                <p>🚚 35 mins</p>
+                <a href="Menu.html?restaurant=pizzahut">
+                    <button style="padding:12px 25px;background:#FF6B35;color:white;border:none;border-radius:8px;">
+                        View Menu
+                    </button>
+                </a>
+            </div>
+        </td>
+    </tr>
+
+</table>
+<table id="monginis" align="center" cellpadding="20" cellspacing="20">
+    <tr>
+        <td align="center" style="border:1px solid #DDDDDD; border-radius:10px; background-color: white; width: 500px;">
+            <div style="padding:20px;">
+                <img src="monginis.jpg" width="220" height="170">
+                <h2>Monginis</h2>
+                <p>🍰 Bakery</p>
+                <p>⭐ 4.6</p>
+                <p>💰 ₹₹</p>
+                <p>🚚 20 mins</p>
+                <a href="Menu.html?restaurant=monginis">
+                    <button style="padding:12px 25px;background:#FF6B35;color:white;border:none;border-radius:8px;">
+                        View Menu
+                    </button>
+                </a>
+            </div>
+        </td>
+    </tr>
+</table>
+<table id="wokonfire" align="center" cellpadding="20" cellspacing="20">
+    <tr>
+        <td align="center" width=520px; style="border:1px solid #DDDDDD; border-radius:10px; background-color: white; width: 500px;">
+            <div style="padding:20px;">
+                <img src="wok on fire.jpg" width="220" height="170">
+                <h2>Wok On Fire</h2>
+                <p>🍜 Chinese</p>
+                <p>⭐ 4.5</p>
+                <p>💰 ₹₹</p>
+                <p>🚚 30 mins</p>
+                <a href="Menu.html?restaurant=wokonfire">
+                    <button style="padding:12px 25px;background:#FF6B35;color:white;border:none;border-radius:8px;">
+                        View Menu
+                    </button>
+                </a>
+            </div>
+        </td>
+    </tr>
+
+</table>
+
+<table id="subway" align="center" cellpadding="20" cellspacing="20">
+    <tr>
+        <td align="center" width=520px; style="border:1px solid #DDDDDD; border-radius:10px; background-color: white; width: 500px;">
+            <div style="padding:20px;">
+                <img src="subway.png" width="220" height="170">
+                <h2>Subway</h2>
+                <p>🥗 Healthy</p>
+                <p>⭐ 4.4</p>
+                <p>💰 ₹₹</p>
+                <p>🚚 25 mins</p>
+                <a href="Menu.html?restaurant=subway">
+                    <button style="padding:12px 25px;background:#FF6B35;color:white;border:none;border-radius:8px;">
+                        View Menu
+                    </button>
+                </a>
+
+            </div>
+        </td>
+    </tr>
+
+</table>
+
+<table id="shakemaker" align="center" cellpadding="20" cellspacing="20">
+    <tr>
+        <td align="center" width=520px; style="border:1px solid #DDDDDD; border-radius:10px; background-color: white; width: 500px;">
+            <div style="padding:20px;">
+                <img src="shake maker.png" width="220" height="170">
+                <h2>Shake Maker</h2>
+                <p>🥤 Beverages</p>
+                <p>⭐ 4.3</p>
+                <p>💰 ₹₹</p>
+                <p>🚚 25 mins</p>
+                <a href="Menu.html?restaurant=shakemaker">
+                    <button style="padding:12px 25px;background:#FF6B35;color:white;border:none;border-radius:8px;">
+                        View Menu
+                    </button>
+                </a>
+
+            </div>
+        </td>
+    </tr>
+
+</table>
+<script src="script.js"></script>
+<script>
+    function filterRestaurants(){
+        let cuisine = document.getElementById("cuisine").value;
+        let rating = parseFloat(document.getElementById("rating").value);
+        let price = document.getElementById("price").value;
+        let restaurants = [
+            {
+                id:"dominos",
+                cuisine:"Pizza",
+                rating:4.5,
+                price:"₹₹"
+            },
+            {
+                id:"mcdonalds",
+                cuisine:"Fast Food",
+                rating:4.4,
+                price:"₹"
+            },
+            {
+                id:"pizzahut",
+                cuisine:"Italian",
+                rating:4.3,
+                price:"₹₹"
+            },
+            {
+                id:"monginis",
+                cuisine:"Bakery",
+                rating:4.6,
+                price:"₹₹"
+            },
+            {
+                id:"wokonfire",
+                cuisine:"Chinese",
+                rating:4.5,
+                price:"₹₹"
+            },
+            {
+                id:"subway",
+                cuisine:"Healthy",
+                rating:4.4,
+                price:"₹₹"
+            },
+            {
+                id:"shakemaker",
+                cuisine:"beverage",
+                rating:4.3,
+                price:"₹₹"
+            }
+        ];
+        restaurants.forEach(function(r){
+            let show = true;
+            if(cuisine != "All" && r.cuisine != cuisine)
+                show = false;
+            if(r.rating < rating)
+                show = false;
+            if(price != "All" && r.price != price)
+                show = false;
+            document.getElementById(r.id).style.display =
+                show ? "table" : "none";
+        });
+    }
+</script>
+
+</body>
+</html>

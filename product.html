@@ -1,0 +1,1136 @@
+<!-- FreshBite - Food Ordering Template (No Database) -->
+<!-- Free Web Development Internship Online Task -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <h1 style="color: #FF6B35; font-size: 50px; background-color:#FFE5D0; text-align: center;">Product Details</h1>
+
+</head>
+<body style="margin:0;font-family:Arial,Helvetica,sans-serif;background:#FFF8F0;">
+<!-- Navigation -->
+<div align="center" style="margin-top:-98px;">
+    <div id="topbar" style="display:flex;
+            align-items:center;
+            height:30px;
+            padding:20px;
+            top:0;">
+
+        <button onclick="toggleSidebar()"
+                style="
+                font-size:32px;
+                border:2px solid #2D1B12;
+                background:white;
+                cursor:pointer;
+                padding:5px 10px;
+                border-radius:8px;">
+            ☰
+        </button>
+
+    </div>
+    <div id="sidebar"
+         style="
+position:fixed;
+top:0;
+left:-320px;
+width:300px;
+height:100%;
+background:#FFF8F0;
+overflow-y:auto;
+transition:0.4s;
+box-shadow:4px 0 12px rgba(0,0,0,0.25);">
+
+
+        <button onclick="toggleSidebar()"
+                style="
+        font-size:32px;
+        border:2px solid #2D1B12;
+        background:white;
+        cursor:pointer;
+margin-top: 2px;">
+            X
+        </button>
+
+        <a href="index.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Home
+        </a>
+
+        <a href="restaurant.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Restaurant Listing
+        </a>
+
+        <a href="product.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Product Detail
+        </a>
+
+        <a href="shopping.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Shopping Cart
+        </a>
+
+        <a href="checkout.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Checkout
+        </a>
+
+        <a href="user.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            User Account
+        </a>
+
+        <a href="about.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            About Us
+        </a>
+
+        <a href="contact.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Contact Us
+        </a>
+
+    </div>
+
+<table align="center" cellpadding="20" width="80%" >
+    <tr>
+        <td align="center" width=45%; style="border:1px solid #DDDDDD; border-radius:60px; background-color: #FFF8F0;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="pizza.jpg" alt="Pizza" width="600" height="400">
+                <h2>MARGHERITA PIZZA</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <h2 style="color:#FF6B35;">Price: ₹329</h2>
+                <h3>Description</h3>
+                <p>
+                    Freshly baked pizza topped with mozzarella cheese,
+                    tomato sauce, basil leaves and delicious herbs.
+                </p>
+                <h3 style="text-decoration: underline;">Ingredients</h3>
+
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Quantity</th>
+                    </tr>
+
+                    <tr>
+                        <td>Mozzarella Cheese</td>
+                        <td>100 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tomato Sauce</td>
+                        <td>50 ml</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pizza Dough</td>
+                        <td>1 Base</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fresh Basil</td>
+                        <td>5 Leaves</td>
+                    </tr>
+
+                    <tr>
+                        <td>Olive Oil</td>
+                        <td>1 tbsp</td>
+                    </tr>
+
+                    <tr>
+                        <td>Oregano</td>
+                        <td>1 tsp</td>
+                    </tr>
+                </table>
+
+                <h3 style="text-decoration: underline;">Nutritional Information</h3>
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount</th>
+                    </tr>
+                    <tr>
+                        <td>Calories</td>
+                        <td>320 kcal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Protein</td>
+                        <td>12 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td>38 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fat</td>
+                        <td>14 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fiber</td>
+                        <td>3 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sodium</td>
+                        <td>450 mg</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sugar</td>
+                        <td>5 g</td>
+                </table>
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                <div style="width:20px; height:20px; background-color:green; align-items:center; border-radius:40%;"></div>
+                <h3>Veg</h3>
+                </div>
+
+                <h3>Quantity</h3>
+
+                <button onclick="decrementPizza()">-</button>
+                <input
+                        type="text"
+                        id="pizzaquantity"
+                        value="1"
+                        readonly
+                        style="width:40px; text-align:center;">
+                <button onclick="incrementPizza()">+</button>
+                <script src="script.js"></script>
+
+                <div>
+                <button onclick="addToCart('Margherita Pizza',329,'pizza.jpg',parseInt(document.getElementById('pizzaquantity').value))" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Add to Cart</button>
+                    <a href="shopping.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Go to Cart</button></a>
+                    <button onclick="wishList('Margherita Pizza',329)" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">
+                        ❤️ Wishlist
+                    </button>
+                </div>
+            </div>
+        </td>
+    </tr>
+
+</table>
+
+<table align="center" cellpadding="20" width="80%" >
+    <tr>
+        <td align="center" width=45%; style="border:1px solid #DDDDDD; border-radius:60px; background-color: #FFF8F0;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="burger.jpg" alt="Burger" width="600" height="400">
+                <h2>CHICKEN BURGER</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <h2 style="color:#FF6B35;">Price: ₹229</h2>
+                <h3>Description</h3>
+                <p>
+                    Our Chicken Burger is made with a juicy grilled chicken patty, fresh lettuce,
+                    tomatoes, cheese, onions, and creamy mayonnaise, all served in a soft toasted bun.
+                    It is a delicious and satisfying meal perfect for lunch or dinner.
+                </p>
+                <h3 style="text-decoration: underline;">Ingredients</h3>
+
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Quantity</th>
+                    </tr>
+
+                    <tr>
+                        <td>Chicken Patty</td>
+                        <td>1 Piece</td>
+                    </tr>
+
+                    <tr>
+                        <td>Burger Bun</td>
+                        <td>1 Bun</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cheese Slice</td>
+                        <td>1 Slice</td>
+                    </tr>
+
+                    <tr>
+                        <td>Lettuce</td>
+                        <td>20 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tomato</td>
+                        <td>2 Slices</td>
+                    </tr>
+
+                    <tr>
+                        <td>Onion</td>
+                        <td>2 Rings</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mayonnaise</td>
+                        <td>20 g</td>
+                    </tr>
+                </table>
+
+                <h3 style="text-decoration: underline;">Nutritional Information</h3>
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount</th>
+                    </tr>
+                    <tr>
+                        <td>Calories</td>
+                        <td>450 kcal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Protein</td>
+                        <td>28 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td>35 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fat</td>
+                        <td>22 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fiber</td>
+                        <td>3 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sodium</td>
+                        <td>780 mg</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sugar</td>
+                        <td>5 g</td>
+                    </tr>
+                </table>
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <div style="width:20px; height:20px; background-color:red; align-items:center; border-radius:40%;"></div>
+                    <h3>Non Veg</h3>
+                </div>
+
+                <h3>Quantity</h3>
+
+                <button onclick="decrementBurger()">-</button>
+                <input
+                        type="text"
+                        id="burgerquantity"
+                        value="1"
+                        readonly
+                        style="width:40px; text-align:center;">
+                <button onclick="incrementBurger()">+</button>
+                <script src="script.js"></script>
+
+                <div>
+                    <button onclick="addToCart('Chicken Burger',229,'burger.jpg',parseInt(document.getElementById('burgerquantity').value))" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Add to Cart</button>
+                    <a href="shopping.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Go to Cart</button></a>
+                    <button onclick="wishList('Chicken Burger',229)" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">
+                        ❤️ Wishlist
+                    </button>
+                </div>
+            </div>
+        </td>
+    </tr>
+
+</table>
+<table align="center" cellpadding="20" width="80%" >
+    <tr>
+        <td align="center" width=45%; style="border:1px solid #DDDDDD; border-radius:60px; background-color: #FFF8F0;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="pasta.jpg" alt="Pasta" width="600" height="400">
+                <h2>WHITE SAUCE PASTA</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <h2 style="color:#FF6B35;">Price: ₹299</h2>
+                <h3>Description</h3>
+                <p>
+                    Our White Sauce Pasta is prepared with perfectly cooked pasta tossed in a rich,
+                    creamy white sauce, mixed with fresh vegetables, herbs, and parmesan cheese.
+                    It offers a smooth, cheesy flavor that makes it a delicious and satisfying meal.
+                </p>
+                <h3 style="text-decoration: underline;">Ingredients</h3>
+
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Quantity</th>
+                    </tr>
+
+                    <tr>
+                        <td>Pasta</td>
+                        <td>200 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>White Sauce</td>
+                        <td>100 ml</td>
+                    </tr>
+
+                    <tr>
+                        <td>Milk</td>
+                        <td>150 ml</td>
+                    </tr>
+
+                    <tr>
+                        <td>Butter</td>
+                        <td>20 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Parmesan Cheese</td>
+                        <td>30 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mixed Vegetables</td>
+                        <td>80 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>#2D1B12 Pepper</td>
+                        <td>1 tsp</td>
+                    </tr>
+
+                    <tr>
+                        <td>Oregano</td>
+                        <td>1 tsp</td>
+                    </tr>
+
+                </table>
+
+                <h3 style="text-decoration: underline;">Nutritional Information</h3>
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount</th>
+                    </tr>
+                    <tr>
+                        <td>Calories</td>
+                        <td>380 kcal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Protein</td>
+                        <td>13 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td>48 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fat</td>
+                        <td>16 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fiber</td>
+                        <td>4 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sodium</td>
+                        <td>520 mg</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sugar</td>
+                        <td>6 g</td>
+                    </tr>
+                </table>
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <div style="width:20px; height:20px; background-color:green; align-items:center; border-radius:40%;"></div>
+                    <h3>Veg</h3>
+                </div>
+
+                <h3>Quantity</h3>
+
+                <button onclick="decrementPasta()">-</button>
+                <input
+                        type="text"
+                        id="pastaquantity"
+                        value="1"
+                        readonly
+                        style="width:40px; text-align:center;">
+                <button onclick="incrementPasta()">+</button>
+                <script src="script.js"></script>
+
+                <div>
+                    <button onclick="addToCart('White Sauce Pasta',299,'pasta.jpg',parseInt(document.getElementById('pastaquantity').value))" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Add to Cart</button>
+                    <a href="shopping.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Go to Cart</button></a>
+                    <button onclick="wishList('White Sauce Pata',299)" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">
+                        ❤️ Wishlist
+                    </button>
+                </div>
+            </div>
+        </td>
+    </tr>
+
+</table>
+<table align="center" cellpadding="20" width="80%" >
+    <tr>
+        <td align="center" width=45%; style="border:1px solid #DDDDDD; border-radius:60px; background-color: #FFF8F0;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="choco.jpg" alt="Choco" width="600" height="400">
+                <h2>OREO CHOCOLATE SHAKE</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <h2 style="color:#FF6B35;">Price: ₹189</h2>
+                <h3>Description</h3>
+                <p>
+                    Our Oreo Chocolate Shake is a creamy and delicious beverage made with
+                    crushed Oreo cookies, chilled milk, chocolate syrup, and ice cream.
+                    It is blended perfectly to create a rich and refreshing shake,
+                    topped with Oreo crumbs for an extra crunchy flavor.
+                </p>
+                <h3 style="text-decoration: underline;">Ingredients</h3>
+
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Quantity</th>
+                    </tr>
+
+                    <tr>
+                        <td>Oreo Cookies</td>
+                        <td>5 Pieces</td>
+                    </tr>
+
+                    <tr>
+                        <td>Milk</td>
+                        <td>250 ml</td>
+                    </tr>
+
+                    <tr>
+                        <td>Vanilla Ice Cream</td>
+                        <td>2 Scoops</td>
+                    </tr>
+
+                    <tr>
+                        <td>Chocolate Syrup</td>
+                        <td>20 ml</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sugar</td>
+                        <td>15 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ice Cubes</td>
+                        <td>5-6 Pieces</td>
+                    </tr>
+
+                    <tr>
+                        <td>Whipped Cream</td>
+                        <td>30 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Oreo Crumbs</td>
+                        <td>10 g</td>
+                    </tr>
+
+                </table>
+
+                <h3 style="text-decoration: underline;">Nutritional Information</h3>
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount</th>
+                    </tr>
+                    <tr>
+                        <td>Calories</td>
+                        <td>380 kcal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Protein</td>
+                        <td>9 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td>52 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fat</td>
+                        <td>16 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fiber</td>
+                        <td>2 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sodium</td>
+                        <td>220 mg</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sugar</td>
+                        <td>38 g</td>
+                    </tr>
+                </table>
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <div style="width:20px; height:20px; background-color:green; align-items:center; border-radius:40%;"></div>
+                    <h3>Veg</h3>
+                </div>
+
+                <h3>Quantity</h3>
+
+                <button onclick="decrementChoco()">-</button>
+                <input
+                        type="text"
+                        id="chocoquantity"
+                        value="1"
+                        readonly
+                        style="width:40px; text-align:center;">
+                <button onclick="incrementChoco()">+</button>
+                <script src="script.js"></script>
+
+                <div>
+                    <button onclick="addToCart('Oreo Chocolate Shake',189,'Choco.jpg',parseInt(document.getElementById('chocoquantity').value))" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Add to Cart</button>
+                    <a href="shopping.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Go to Cart</button></a>
+                    <button onclick="wishList('Oreo Chocolate Shake',189)" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">
+                        ❤️ Wishlist
+                    </button>
+                </div>
+            </div>
+        </td>
+    </tr>
+
+</table>
+
+    <table align="center" cellpadding="20" width="80%" >
+        <tr>
+            <td align="center" width=45%; style="border:1px solid #DDDDDD; border-radius:60px; background-color: #FFF8F0;">
+                <div style="padding:20px;">
+                    <img style="margin-right:30px;" src="cake.jpg" alt="Cake" width="600" height="400">
+                    <h2>CHOCOLATE CAKE</h2>
+                    <p>⭐⭐⭐⭐⭐</p>
+                    <h2 style="color:#FF6B35;">Price: ₹169</h2>
+                    <h3>Description</h3>
+                    <p>
+                        Our Chocolate Cake is made with soft chocolate sponge layers,
+                        rich cocoa, creamy chocolate frosting, and topped with chocolate
+                        shavings. It is a perfect dessert for birthdays, celebrations,
+                        or anyone craving a delicious chocolate treat.
+                    </p>
+                    <h3 style="text-decoration: underline;">Ingredients</h3>
+
+                    <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                        <tr>
+                            <th>Ingredient</th>
+                            <th>Quantity</th>
+                        </tr>
+
+                        <tr>
+                            <td>Chocolate Sponge</td>
+                            <td>2 Layers</td>
+                        </tr>
+
+                        <tr>
+                            <td>Cocoa Powder</td>
+                            <td>40 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Chocolate Cream</td>
+                            <td>80 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Butter</td>
+                            <td>30 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Milk</td>
+                            <td>100 ml</td>
+                        </tr>
+
+                        <tr>
+                            <td>Sugar</td>
+                            <td>50 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Chocolate Chips</td>
+                            <td>20 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Vanilla Essence</td>
+                            <td>1 tsp</td>
+                        </tr>
+                    </table>
+
+                    <h3 style="text-decoration: underline;">Nutritional Information</h3>
+                    <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                        <tr>
+                            <th>Nutrient</th>
+                            <th>Amount</th>
+                        </tr>
+                        <tr>
+                            <td>Calories</td>
+                            <td>420 kcal</td>
+                        </tr>
+
+                        <tr>
+                            <td>Protein</td>
+                            <td>6 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Carbohydrates</td>
+                            <td>55 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Fat</td>
+                            <td>20 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Fiber</td>
+                            <td>3 g</td>
+                        </tr>
+
+                        <tr>
+                            <td>Sodium</td>
+                            <td>280 mg</td>
+                        </tr>
+
+                        <tr>
+                            <td>Sugar</td>
+                            <td>35 g</td>
+                        </tr>
+                    </table>
+
+                    <div style="display:flex;align-items:center;gap:10px;">
+                        <div style="width:20px; height:20px; background-color:green; align-items:center; border-radius:40%;"></div>
+                        <h3>Veg</h3>
+                    </div>
+
+                    <h3>Quantity</h3>
+
+                    <button onclick="decrementCake()">-</button>
+                    <input
+                            type="text"
+                            id="cakequantity"
+                            value="1"
+                            readonly
+                            style="width:40px; text-align:center;">
+                    <button onclick="incrementCake()">+</button>
+                    <script src="script.js"></script>
+
+                    <div>
+                        <button onclick="addToCart('Chocolate Cake',169,'cake.jpg',parseInt(document.getElementById('cakequantity').value))" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Add to Cart</button>
+                        <a href="shopping.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Go to Cart</button></a>
+                        <button onclick="wishList('Chocolate Cake',169)" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">
+                            ❤️ Wishlist
+                        </button>
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+    </table>
+
+<table align="center" cellpadding="20" width="80%" >
+    <tr>
+        <td align="center" width=45%; style="border:1px solid #DDDDDD; border-radius:60px; background-color: #FFF8F0;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="chinese.jpg" alt="Noodles" width="600" height="400">
+                <h2>HAKKA NOODLES</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <h2 style="color:#FF6B35;">Price: ₹239</h2>
+                <h3>Description</h3>
+                <p>
+                    Our Veg Hakka Noodles are stir-fried with fresh vegetables, flavorful sauces,
+                    and aromatic spices. They offer a perfect balance of taste and texture, making
+                    them a delicious choice for lunch or dinner.
+                </p>
+                <h3 style="text-decoration: underline;">Ingredients</h3>
+
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Quantity</th>
+                    </tr>
+
+                    <tr>
+                        <td>Hakka Noodles</td>
+                        <td>200 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cabbage</td>
+                        <td>40 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Carrot</td>
+                        <td>30 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Capsicum</td>
+                        <td>30 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Spring Onion</td>
+                        <td>20 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Soy Sauce</td>
+                        <td>15 ml</td>
+                    </tr>
+
+                    <tr>
+                        <td>Chili Sauce</td>
+                        <td>10 ml</td>
+                    </tr>
+
+                    <tr>
+                        <td>#2D1B12 Pepper</td>
+                        <td>1 tsp</td>
+                    </tr>
+
+
+                </table>
+
+                <h3 style="text-decoration: underline;">Nutritional Information</h3>
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount</th>
+                    </tr>
+                    <tr>
+                        <td>Calories</td>
+                        <td>340 kcal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Protein</td>
+                        <td>10 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td>52 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fat</td>
+                        <td>11 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fiber</td>
+                        <td>5 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sodium</td>
+                        <td>680 mg</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sugar</td>
+                        <td>6 g</td>
+                    </tr>
+                </table>
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <div style="width:20px; height:20px; background-color:green; align-items:center; border-radius:40%;"></div>
+                    <h3>Veg</h3>
+                </div>
+
+                <h3>Quantity</h3>
+
+                <button onclick="decrementNoodles()">-</button>
+                <input
+                        type="text"
+                        id="noodlesquantity"
+                        value="1"
+                        readonly
+                        style="width:40px; text-align:center;">
+                <button onclick="incrementNoodles()">+</button>
+                <script src="script.js"></script>
+
+                <div>
+                    <button onclick="addToCart('Hakka Noodles',239,'chinese.jpg',parseInt(document.getElementById('noodlesquantity').value))" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Add to Cart</button>
+                    <a href="shopping.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Go to Cart</button></a>
+                    <button onclick="wishList('Hakka Noodles',239)" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">
+                        ❤️ Wishlist
+                    </button>
+                </div>
+            </div>
+        </td>
+    </tr>
+
+</table>
+
+<table align="center" cellpadding="20" width="80%" >
+    <tr>
+        <td align="center" width=45%; style="border:1px solid #DDDDDD; border-radius:60px; background-color: #FFF8F0;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="salad.jpg" alt="Salad" width="600" height="400">
+                <h2>GREEK SALAD</h2>
+                <p>⭐⭐⭐⭐⭐</p>
+                <h2 style="color:#FF6B35;">Price: ₹249</h2>
+                <h3>Description</h3>
+                <p>
+                    Our Fresh Garden Salad is made with crisp lettuce, juicy tomatoes, cucumbers,
+                    carrots, sweet corn, and olives, tossed with a light olive oil dressing.
+                    It is a healthy, refreshing, and nutritious meal perfect for any time of the day.
+                </p>
+                <h3 style="text-decoration: underline;">Ingredients</h3>
+
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Ingredient</th>
+                        <th>Quantity</th>
+                    </tr>
+
+                    <tr>
+                        <td>Lettuce</td>
+                        <td>80 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Tomato</td>
+                        <td>50 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cucumber</td>
+                        <td>50 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Carrot</td>
+                        <td>40 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sweet Corn</td>
+                        <td>30 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>#2D1B12 Olives</td>
+                        <td>20 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Olive Oil Dressing</td>
+                        <td>15 ml</td>
+                    </tr>
+
+                    <tr>
+                        <td>#2D1B12 Pepper</td>
+                        <td>1 tsp</td>
+                    </tr>
+
+                </table>
+
+                <h3 style="text-decoration: underline;">Nutritional Information</h3>
+                <table style="color:#FF6B35; background-color:white; border-color: #2D1B12" border="10" cellpadding="10" cellspacing="0">
+                    <tr>
+                        <th>Nutrient</th>
+                        <th>Amount</th>
+                    </tr>
+                    <tr>
+                        <td>Calories</td>
+                        <td>180 kcal</td>
+                    </tr>
+
+                    <tr>
+                        <td>Protein</td>
+                        <td>5 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Carbohydrates</td>
+                        <td>18 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fat</td>
+                        <td>9 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fiber</td>
+                        <td>6 g</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sodium</td>
+                        <td>220 mg</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sugar</td>
+                        <td>8 g</td>
+                    </tr>
+
+                </table>
+
+                <div style="display:flex;align-items:center;gap:10px;">
+                    <div style="width:20px; height:20px; background-color:blue; align-items:center; border-radius:40%;"></div>
+                    <h3>Gluten-Free</h3>
+                </div>
+
+                <h3>Quantity</h3>
+
+                <button onclick="decrementSalad()">-</button>
+                <input
+                        type="text"
+                        id="saladquantity"
+                        value="1"
+                        readonly
+                        style="width:40px; text-align:center;">
+                <button onclick="incrementSalad()">+</button>
+                <script src="script.js"></script>
+
+                <div>
+                    <button onclick="addToCart('Greek Salad',249,'salad.jpg',parseInt(document.getElementById('saladquantity').value))" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Add to Cart</button>
+                    <a href="shopping.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">Go to Cart</button></a>
+                    <button onclick="wishList('Greek Salad',249)" style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">
+                        ❤️ Wishlist
+                    </button>
+                </div>
+            </div>
+        </td>
+    </tr>
+
+</table>
+<script>
+    function wishList(name, price) {
+        console.log("Wishlist button clicked");
+        var wishlist = JSON.parse(localStorage.getItem('wishlist'));
+        if (wishlist == null) {
+            wishlist = [];
+        }
+        wishlist.push({
+            name: name,
+            price: price,
+        });
+        localStorage.setItem('wishlist', JSON.stringify(wishlist));
+        console.log(localStorage.getItem("wishlist"));
+        alert('Added to Wishlist');
+    }
+</script>
+
+</body>
+</html>

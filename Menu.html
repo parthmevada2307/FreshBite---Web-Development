@@ -1,0 +1,348 @@
+<!-- FreshBite - Food Ordering Template (No Database) -->
+<!-- Free Web Development Internship Online Task -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <h1 style="color: #FF6B35; font-size: 50px; background-color: antiquewhite; text-align: center;">Menu Page</h1>
+
+</head>
+<body style="margin:0;font-family:Arial,Helvetica,sans-serif;background:#FFF8F0;">
+<!-- Navigation -->
+<div align="center" style="margin-top:-98px;">
+    <div id="topbar" style="display:flex;
+            align-items:center;
+            height:30px;
+            padding:20px;
+            top:0;">
+
+        <button onclick="toggleSidebar()"
+                style="
+                font-size:32px;
+                border:2px solid #2D1B12;
+                background:white;
+                cursor:pointer;
+                padding:5px 10px;
+                border-radius:8px;">
+            ☰
+        </button>
+
+    </div>
+    <div id="sidebar"
+         style="
+position:fixed;
+top:0;
+left:-320px;
+width:300px;
+height:100%;
+background:#FFF8F0;
+overflow-y:auto;
+transition:0.4s;
+box-shadow:4px 0 12px rgba(0,0,0,0.25);">
+
+
+        <button onclick="toggleSidebar()"
+                style="
+        font-size:32px;
+        border:2px solid #2D1B12;
+        background:white;
+        cursor:pointer;
+margin-top: 2px;">
+            X
+        </button>
+
+        <a href="index.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Home
+        </a>
+
+        <a href="restaurant.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Restaurant Listing
+        </a>
+
+        <a href="product.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Product Detail
+        </a>
+
+        <a href="shopping.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Shopping Cart
+        </a>
+
+        <a href="checkout.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Checkout
+        </a>
+
+        <a href="user.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            User Account
+        </a>
+
+        <a href="about.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            About Us
+        </a>
+
+        <a href="contact.html"
+           style="
+display:flex;
+align-items:center;
+padding:18px;
+margin:15px;
+background:white;
+border-radius:10px;
+text-decoration:none;
+color:#2D1B12;
+font-size:22px;
+font-weight:bold;
+box-shadow:0 2px 8px rgba(0,0,0,.15);">
+            Contact Us
+        </a>
+
+    </div>
+
+
+           <h2 align="center">Our Delicious Menu</h2>
+           <div id="domino">
+           <table align="center" cellpadding="20" cellspacing="20">
+               <tr>
+                   <td align="center" style="border:1px solid #DDDDDD; border-radius:10px; background-color: white;">
+                       <div style="padding:20px;">
+                           <img style="margin-right:30px;" src="pizza.jpg" alt="Pizza" width="100%" height="450">
+                           <h3>MARGHERITA PIZZA</h3>
+                           <div style="width:20px; height:20px; background-color:green; border-radius:40%;"></div><h2>Veg</h2>
+                           <p>Fresh Mozzarella with tomato sauce</p>
+                           <h3>Price: ₹329</h3>
+                           <a href="product.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">View Details</button></a>
+                       </div>
+                   </td>
+               </tr>
+
+           </table>
+           </div>
+
+<div id="mcdonald">
+<table align="center" cellpadding="20" cellspacing="20">
+    <tr>
+        <td align="center" style="border:1px solid #DDDDDD; border-radius:10px; background-color: white;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="burger.jpg" alt="Burger" width="100%" height="450">
+                <h3>CHICKEN BURGER</h3>
+                <div style="width:20px; height:20px; background-color:red; border-radius:40%;"></div><h2>Non-veg</h2>
+                <p>Grilled Chicken Cheese and lettuce</p>
+                <h3>Price: ₹229</h3>
+                <a href="product.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">View Details</button></a>
+            </div>
+        </td>
+    </tr>
+
+</table>
+</div>
+
+<div id="pizzahut">
+<table align="center" cellpadding="20" cellspacing="70">
+    <tr>
+        <td align="center" width=520px; style="border:1px solid #DDDDDD; border-radius:10px; background-color: white;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="Pasta.jpg" alt="Pasta" width="100%" height="450">
+                <h3>WHITE SAUCE PASTA</h3>
+                <div style="width:20px; height:20px; background-color:green; border-radius:40%;"></div><h2>Veg</h2>
+                <p>Creamy Pasta with Vegetables</p>
+                <h3>Price: ₹299</h3>
+                <a href="product.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">View Details</button></a>
+            </div>
+        </td>
+    </tr>
+
+</table>
+</div>
+
+<div id="monginis">
+<table align="center" cellpadding="20" cellspacing="20">
+    <tr>
+        <td align="center" style="border:1px solid #DDDDDD; border-radius:10px; background-color: white;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="cake.jpg" alt="Cake" width="100%" height="450">
+                <h3>CHOCOLATE CAKE</h3>
+                <div style="width:20px; height:20px; background-color:green; border-radius:40%;"></div><h2>Veg</h2>
+                <p>Rich Chocolate Cake</p>
+                <h3>Price: ₹169</h3>
+                <a href="product.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">View Details</button></a>
+            </div>
+        </td>
+    </tr>
+</table>
+</div>
+
+<div id="wokonfire">
+<table align="center" cellpadding="20" cellspacing="70">
+    <tr>
+        <td align="center" width=520px; style="border:1px solid #DDDDDD; border-radius:10px; background-color: white;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="chinese.jpg" alt="Chinese" width="100%" height="450">
+                <h3>HAKKA NOODLES</h3>
+                <div style="width:20px; height:20px; background-color:green; border-radius:40%;"></div><h2>Veg</h2>
+                <p>Veg Noodles</p>
+                <h3>Price: ₹239</h3>
+                <a href="product.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">View Details</button></a>
+            </div>
+        </td>
+    </tr>
+
+</table>
+</div>
+
+<div id="subway">
+<table align="center" cellpadding="20" cellspacing="70">
+    <tr>
+        <td align="center" width=520px; style="border:1px solid #DDDDDD; border-radius:10px; background-color: white;">
+            <div style="padding:20px;">
+                <img style="margin-right:30px;" src="salad.jpg" alt="Salad" width="100%" height="450">
+                <h3>GREEK SALAD</h3>
+                <div style="width:20px; height:20px; background-color:blue; border-radius:40%;"></div><h2>Gluten-Free</h2>
+                <p>Fresh Vegetables</p>
+                <h3>Price: ₹249</h3>
+                <a href="product.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">View Details</button></a>
+            </div>
+        </td>
+    </tr>
+
+</table>
+</div>
+    <div id="shakemaker">
+        <table align="center" cellpadding="20" cellspacing="70">
+            <tr>
+                <td align="center" width=520px; style="border:1px solid #DDDDDD; border-radius:10px; background-color: white;">
+                    <div style="padding:20px;">
+                        <img style="margin-right:30px;" src="choco.jpg" alt="Choco" width="100%" height="450">
+                        <h3>OREO CHOCOLATE SHAKE</h3>
+                        <div style="width:20px; height:20px; background-color:green; border-radius:40%;"></div><h2>Veg</h2>
+                        <p>Creamy Oreo Cookies blended with chocolate and milk</p>
+                        <h3>Price: ₹189</h3>
+                        <a href="product.html"><button style="background-color:#FF6B35;color:#2D1B12;border:none;padding:20px 25px;font-size:18px;margin:3px;font-weight:bold;border-radius:8px;cursor:pointer">View Details</button></a>
+                    </div>
+                </td>
+            </tr>
+
+        </table>
+</div>
+<script>
+
+    const params = new URLSearchParams(window.location.search);
+
+    const restaurant = params.get("restaurant");
+    document.getElementById("domino").style.display = "none";
+    document.getElementById("mcdonald").style.display = "none";
+    document.getElementById("pizzahut").style.display = "none";
+    document.getElementById("monginis").style.display = "none";
+    document.getElementById("wokonfire").style.display = "none";
+    document.getElementById("subway").style.display = "none";
+    document.getElementById("shakemaker").style.display = "none";
+
+    if(restaurant=="dominos"){
+        document.getElementById("domino").style.display="block";
+    }
+    if(restaurant=="mcdonalds"){
+        document.getElementById("mcdonald").style.display="block";
+    }
+    if(restaurant=="pizzahut"){
+        document.getElementById("pizzahut").style.display="block";
+    }
+    if(restaurant=="monginis"){
+        document.getElementById("monginis").style.display="block";
+    }
+    if(restaurant=="wokonfire"){
+        document.getElementById("wokonfire").style.display="block";
+    }
+    if(restaurant=="subway"){
+        document.getElementById("subway").style.display="block";
+    }
+    if(restaurant=="shakemaker"){
+        document.getElementById("shakemaker").style.display="block";
+    }
+</script>
+    <script src="script.js"></script>
+</div>
+</body>
+</html>
