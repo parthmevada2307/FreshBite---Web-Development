@@ -84,6 +84,10 @@
                 "Invalid Email or Password";
         }
     }
+     let user = {email, password};
+     localStorage.setItem("user", JSON.stringify(user));
+     alert("Login Successfully");
+     window.location.href="index.html";
 </script>
 </body>
 </html>
